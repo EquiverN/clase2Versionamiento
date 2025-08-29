@@ -1,5 +1,6 @@
 void setup(){
-size(600,600);
+size(900,900);
+background(100);
 }
 
 void draw(){
